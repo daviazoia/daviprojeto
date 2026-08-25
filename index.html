@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Futebol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>⚽ Quiz de Futebol</h1>
+
+        <p class="subtitulo">
+            Responda às perguntas e veja onde suas escolhas vão te levar!
+        </p>
+
+        <div id="quiz">
+
+            <div class="progresso">
+                Pergunta <span id="numero">1</span>
+            </div>
+
+            <h2 id="pergunta">
+                Carregando pergunta...
+            </h2>
+
+            <div id="respostas"></div>
+
+            <p id="resultado"></p>
+
+        </div>
+
+        <button id="reiniciar" onclick="reiniciarQuiz()">
+            🔄 Jogar novamente
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
